@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubik's Cube Solver - Cheatsheet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎲 Rubik's Cube Solver</h1>
+            <p class="subtitle">Step-by-step algorithms to solve any Rubik's cube</p>
+        </header>
+
+        <main>
+            <!-- Step 1: White Cross -->
+            <section class="step-card">
+                <div class="step-header">
+                    <span class="step-number">1</span>
+                    <h2>White Cross</h2>
+                </div>
+                <div class="step-content">
+                    <div class="cube-container" id="cube-white-cross"></div>
+                    <div class="algorithm-info">
+                        <h3>Algorithm</h3>
+                        <p class="algorithm-text" id="algo-white-cross">Waiting for algorithm...</p>
+                        <p class="algorithm-description" id="desc-white-cross"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 2: White Corners -->
+            <section class="step-card">
+                <div class="step-header">
+                    <span class="step-number">2</span>
+                    <h2>White Corners</h2>
+                </div>
+                <div class="step-content">
+                    <div class="cube-container" id="cube-white-corners"></div>
+                    <div class="algorithm-info">
+                        <h3>Algorithm</h3>
+                        <p class="algorithm-text" id="algo-white-corners">Waiting for algorithm...</p>
+                        <p class="algorithm-description" id="desc-white-corners"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 3: Second Layer -->
+            <section class="step-card">
+                <div class="step-header">
+                    <span class="step-number">3</span>
+                    <h2>Second Layer</h2>
+                </div>
+                <div class="step-content">
+                    <div class="algorithms-grid">
+                        <div class="sub-algorithm">
+                            <h4>Left Algorithm</h4>
+                            <div class="cube-container" id="cube-second-left"></div>
+                            <p class="algorithm-text" id="algo-second-left">Waiting for algorithm...</p>
+                        </div>
+                        <div class="sub-algorithm">
+                            <h4>Right Algorithm</h4>
+                            <div class="cube-container" id="cube-second-right"></div>
+                            <p class="algorithm-text" id="algo-second-right">Waiting for algorithm...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 4: Yellow Face -->
+            <section class="step-card">
+                <div class="step-header">
+                    <span class="step-number">4</span>
+                    <h2>Yellow Face</h2>
+                </div>
+                <div class="step-content">
+                    <div class="algorithms-grid">
+                        <div class="sub-algorithm">
+                            <h4>Line Pattern</h4>
+                            <div class="cube-container" id="cube-yellow-line"></div>
+                            <p class="algorithm-text" id="algo-yellow-line">Waiting for algorithm...</p>
+                        </div>
+                        <div class="sub-algorithm">
+                            <h4>Hook Pattern</h4>
+                            <div class="cube-container" id="cube-yellow-hook"></div>
+                            <p class="algorithm-text" id="algo-yellow-hook">Waiting for algorithm...</p>
+                        </div>
+                        <div class="sub-algorithm">
+                            <h4>Fish Pattern</h4>
+                            <div class="cube-container" id="cube-yellow-fish"></div>
+                            <p class="algorithm-text" id="algo-yellow-fish">Waiting for algorithm...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 5: Final Layer -->
+            <section class="step-card">
+                <div class="step-header">
+                    <span class="step-number">5</span>
+                    <h2>Final Layer</h2>
+                </div>
+                <div class="step-content">
+                    <div class="algorithms-grid">
+                        <div class="sub-algorithm">
+                            <h4>Position Corners</h4>
+                            <div class="cube-container" id="cube-final-position"></div>
+                            <p class="algorithm-text" id="algo-final-position">Waiting for algorithm...</p>
+                        </div>
+                        <div class="sub-algorithm">
+                            <h4>Solve Corners</h4>
+                            <div class="cube-container" id="cube-final-solve"></div>
+                            <p class="algorithm-text" id="algo-final-solve">Waiting for algorithm...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Click and drag to rotate the cube visualizations</p>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="cube.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
